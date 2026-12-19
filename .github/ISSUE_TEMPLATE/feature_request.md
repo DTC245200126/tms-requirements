@@ -1,10 +1,10 @@
 
 ---
 name: Feature Request
-about: Đề xuất nhu cầu hoặc tính năng cho hệ thống TMS
+about: "Đề xuất nhu cầu hoặc tính năng cho hệ thống TMS"
 title: "[FEAT-XX] "
-labels: feature, needs-analysis
-assignees: ''
+labels: "feature, needs-analysis"
+assignees: ""
 ---
 
 ## NEED liên quan
@@ -12,7 +12,6 @@ assignees: ''
 - Mô tả NEED:
 
 ## Mô tả FEAT
-
 
 ## Stakeholder được hưởng lợi
 - Primary:
@@ -29,4 +28,3 @@ assignees: ''
 - P0 / P1 / P2 / P3
 
 ## Phụ thuộc
-
