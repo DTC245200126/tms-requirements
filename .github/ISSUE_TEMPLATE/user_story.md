@@ -1,21 +1,19 @@
-
 ---
 name: User Story
-about: Đặc tả ca sử dụng của hệ thống TMS
+about: "Đặc tả Use Case cho hệ thống TMS"
 title: "[UC-XX] "
-labels: use-case, needs-analysis
-assignees: ''
+labels: "use-case, needs-analysis"
+assignees: ""
 ---
 
 ## User Story
-**Là một** ...
-
-**Tôi muốn** ...
-
-**Để** ...
+- Là một:
+- Tôi muốn:
+- Để:
 
 ## FEAT liên quan
 - FEAT ID:
+- Tên FEAT:
 
 ## Acceptance Criteria
 - [ ] Tiêu chí 1
