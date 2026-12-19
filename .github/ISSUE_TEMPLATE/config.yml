@@ -1,0 +1,9 @@
+
+blank_issues_enabled: false
+contact_links:
+  - name: Traceability Matrix
+    url: https://github.com/OWNER/tms-requirements/wiki/Traceability
+    about: Xem ma trận traceability NEED-FEAT-UC-SUPL
+  - name: Câu hỏi về quy trình RE
+    url: https://github.com/OWNER/tms-requirements/discussions
+    about: Đặt câu hỏi về quy trình RE trong GitHub Discussions
